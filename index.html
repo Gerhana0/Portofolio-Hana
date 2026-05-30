@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hana — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">H<span>ana</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="wrapper">
+      <section id="home">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <div class="hero-tag">Code · Math · Study ✦</div>
+            <h1 class="hero-title">Hi! I'm <em>Hana</em><br />in your maeum</h1>
+            <p class="hero-sub">
+              Passionate about implementing math for anything.<br />Let's make
+              it happen together!
+            </p>
+            <div class="hero-btns">
+              <a href="#projects" class="btn btn-primary">View my work</a>
+              <a href="#about" class="btn btn-secondary">About me</a>
+            </div>
+            <div class="scroll-hint">
+              <div class="line"></div>
+              <div class="scroll-dot"></div>
+              <span>Scroll to explore</span>
+            </div>
+          </div>
+          <div class="hero-img">
+            <img
+              src="img/2.png"
+              alt="Hana"
+              onerror="this.style.display = 'none'"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-label reveal">About Me</div>
+        <div class="about-card reveal reveal-delay-1">
+          <div class="about-img-col">
+            <img src="img/1.png" alt="Hana" />
+          </div>
+          <div class="about-content">
+            <div class="section-label">Who I am</div>
+            <h2 class="section-title">Actually<em>...</em></h2>
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-num">3+</div>
+                <div class="stat-label">Years Coding</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">10+</div>
+                <div class="stat-label">Projects Done</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">∞</div>
+                <div class="stat-label">Curiosity</div>
+              </div>
+            </div>
+            <p>
+              I am a highly adaptable individual who thrives on change. In the
+              fast-paced world of technology, I view every new challenge and
+              shift in direction as an opportunity to learn and grow. I feel
+              comfortable working in dynamic environments and am always ready to
+              adjust my strategy to ensure the team continues to move forward,
+              regardless of the circumstances.
+            </p>
+            <div class="hero-btns">
+              <a href="about.html" class="btn btn-primary">More about me</a>
+              <a href="#contact" class="btn btn-secondary">Contact me</a>
+            </div>
+          </div>
+        </div>
+        <div class="skills-strip reveal reveal-delay-2">
+          <div class="skill-pill"><span class="dot"></span>HTML</div>
+          <div class="skill-pill"><span class="dot"></span>CSS</div>
+          <div class="skill-pill"><span class="dot"></span>JavaScript</div>
+          <div class="skill-pill"><span class="dot"></span>JQuery</div>
+          <div class="skill-pill"><span class="dot"></span>PHP</div>
+          <div class="skill-pill"><span class="dot"></span>Laravel</div>
+          <div class="skill-pill"><span class="dot"></span>SQL</div>
+          <div class="skill-pill"><span class="dot"></span>Java</div>
+          <div class="skill-pill"><span class="dot"></span>Git</div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="projects-header reveal">
+          <div class="section-label" style="justify-content: center">
+            My Work
+          </div>
+          <h2 class="section-title">Selected <em>Projects</em></h2>
+          <p style="color: var(--text-muted); font-size: 15px">
+            A few things I've built recently
+          </p>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card reveal">
+            <div class="project-num">01</div>
+            <div class="project-body">
+              <div class="project-info">
+                <div class="project-tag">Web · Project</div>
+                <h3 class="project-name">Study Scope</h3>
+                <p class="project-desc">
+                  An integrated academic repository platform specifically for
+                  FATISDA students that provides learning archives, discussion
+                  forums, and course insights to support a more effective
+                  learning process.
+                </p>
+                <a
+                  href="https://github.com/anisadevina/praktikum-rpl-a-6"
+                  class="btn-ghost"
+                  target="_blank"
+                  >Coming Soon</a
+                >
+              </div>
+              <div class="project-img">
+                <img src="img/study-scope.png" alt="project" />
+              </div>
+            </div>
+          </div>
+          <div class="project-card reveal reveal-delay-1">
+            <div class="project-num">02</div>
+            <div class="project-body">
+              <div class="project-info">
+                <div class="project-tag">Web · Project</div>
+                <h3 class="project-name">UNS Store</h3>
+                <p class="project-desc">
+                  An integrated sales website designed to simplify the
+                  transaction process, manage customer orders more effectively,
+                  and provide real-time stock monitoring to improve efficiency
+                  and reduce errors in limited product sales.
+                </p>
+                <a href="#" class="btn-ghost">Coming Soon</a>
+              </div>
+              <div class="project-img">
+                <img src="img/coming-soon.png" alt="project" />
+              </div>
+            </div>
+          </div>
+          <div class="project-card reveal reveal-delay-2">
+            <div class="project-num">03</div>
+            <div class="project-body">
+              <div class="project-info">
+                <div class="project-tag">Web · Education</div>
+                <h3 class="project-name">Anti Bullying Website</h3>
+                <p class="project-desc">
+                  Created a website as part of a community service program at
+                  SMPN 24 Surakarta to introduce students to digital technology
+                  while raising awareness about bullying prevention through
+                  interactive and educational web-based content.
+                </p>
+                <a
+                  href="https://gerhana0.github.io/Anti_Bullying_Website/index.html"
+                  class="btn-ghost"
+                  target="_blank"
+                  >See Result</a
+                >
+              </div>
+              <div class="project-img">
+                <img src="img/anti-bullying.png" alt="project" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="more-projects">
+          <a href="projects.html" class="btn-ghost">See Another Projects</a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact-card reveal">
+          <div class="section-label">Get in touch</div>
+          <h2 class="section-title">Let's <em>Connect</em></h2>
+          <p>
+            Have a project in mind? Want to collaborate on something cool?<br />I'd
+            love to hear from you!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:faadhilahhanadulset.gmail.com" class="contact-link"
+              >Email</a
+            >
+            <a
+              href="https://www.linkedin.com/in/faadhilah-hana-834902295/"
+              class="contact-link"
+              >LinkedIn</a
+            >
+            <a href="https://github.com/Gerhana0" class="contact-link"
+              >GitHub</a
+            >
+            <a
+              href="https://www.instagram.com/hanainyourmaeum"
+              class="contact-link"
+              >Instagram</a
+            >
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-logo">H<span>ana</span> ✦</div>
+      <p class="footer-text">© 2026 Hanadul. All Rights Reserved.</p>
+      <a href="#home" class="footer-back">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Hana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">H<span>ana</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="wrapper">
+      <!-- PAGE HERO -->
+      <div class="page-hero reveal">
+        <div class="page-hero-photo">
+          <img src="img/2.png" alt="Hana" />
+        </div>
+        <div class="page-hero-text">
+          <div class="page-hero-tag">✦ About Me</div>
+          <h1>Faadhilah <em>Hana </em>Gustie Fatimah</h1>
+          <p class="page-hero-sub">
+            Fullstack Enthusiast | Math Applied Enthusiast | AI Enthusiast
+          </p>
+          <div class="page-hero-chips">
+            <span class="hero-chip">📍 Indonesia</span>
+            <span class="hero-chip">🎓 Student</span>
+            <span class="hero-chip">💻 Developer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CV LAYOUT -->
+      <div class="cv-layout">
+        <!-- SIDEBAR -->
+        <aside class="cv-sidebar">
+          <!-- Identitas -->
+          <div class="cv-card reveal">
+            <div class="cv-card-title">Identity</div>
+            <div class="identity-list">
+              <div>
+                <div class="identity-label">Name</div>
+                <div class="identity-value">Faadhilah Hana Gustie Fatimah</div>
+              </div>
+              <div>
+                <div class="identity-label">Stay at</div>
+                <div class="identity-value">Surakarta, Jawa Tengah</div>
+              </div>
+              <div>
+                <div class="identity-label">Email</div>
+                <div class="identity-value">
+                  <a href="mailto:faadhilah0627@gmail.com"
+                    >faadhilah0627@gmail.com</a
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="identity-label">GitHub</div>
+                <div class="identity-value">
+                  <a href="https://github.com/Gerhana0" target="_blank"
+                    >github.com/Gerhana0</a
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="identity-label">LinkedIn</div>
+                <div class="identity-value">
+                  <a
+                    href="https://www.linkedin.com/in/faadhilah-hana-834902295/"
+                    target="_blank"
+                    >linkedin.com/in/faadhilah-hana-834902295</a
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="identity-label">Status</div>
+                <div class="identity-value">Open to Work</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="cv-card reveal reveal-delay-1">
+            <div class="cv-card-title">Soft Skills</div>
+            <div class="softskill-list">
+              <span class="softskill-pill">Leadership</span>
+              <span class="softskill-pill">Problem Solving</span>
+              <span class="softskill-pill">Teamwork</span>
+              <span class="softskill-pill">Communication</span>
+              <span class="softskill-pill">Fast Learner</span>
+              <span class="softskill-pill">Time Management</span>
+              <span class="softskill-pill">Creative</span>
+            </div>
+          </div>
+
+          <!-- Download CV -->
+          <div class="cv-card reveal reveal-delay-2" style="text-align: center">
+            <div class="cv-card-title" style="justify-content: center">
+              Curriculum Vitae
+            </div>
+            <p
+              style="
+                font-size: 13px;
+                color: var(--text-muted);
+                margin-bottom: 18px;
+                line-height: 1.6;
+              "
+            >
+              Download CV lengkap untuk informasi lebih detail
+            </p>
+            <a href="#" class="btn-download" style="justify-content: center"
+              >Download CV</a
+            >
+          </div>
+        </aside>
+
+        <!-- MAIN -->
+        <main class="cv-main">
+          <!-- Tentang -->
+          <div class="cv-card reveal">
+            <div class="cv-card-title">About me</div>
+            <p
+              style="
+                font-size: 14px;
+                color: var(--text-muted);
+                line-height: 1.8;
+                margin-bottom: 12px;
+              "
+            >
+              Hello, I'm Hana. I am a highly adaptable individual who thrives on
+              change. In the fast-paced world of technology, I view every new
+              challenge and shift in direction as an opportunity to learn and
+              grow. I feel comfortable working in dynamic environments and am
+              always ready to adjust my strategy to ensure the team continues to
+              move forward, regardless of the circumstances.
+            </p>
+            <p
+              style="
+                font-size: 14px;
+                color: var(--text-muted);
+                line-height: 1.8;
+              "
+            >
+              My Motto :
+              <em style="color: var(--brown)"
+                >"At least one new lesson every day, cetasss"</em
+              >
+            </p>
+          </div>
+
+          <!-- Pengalaman -->
+          <div class="cv-card reveal reveal-delay-1">
+            <div class="cv-card-title">Pengalaman</div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-left">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-line"></div>
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-period">2026 — Sekarang</div>
+                  <div class="timeline-title">
+                    Co-Leader IT | UI/UX | IT Support
+                  </div>
+                  <div class="timeline-place">Hellocation · Indonesia</div>
+                  <div class="timeline-desc">
+                    Responsible for the UI/UX redesign of
+                    <a href="https://hellocation.id/" style="color: var(--navy)"
+                      >hellocation.id</a
+                    >. Additionally, I serve as IT Support for various Hello
+                    Cation Korea events, where I ensure seamless technical
+                    operations—particularly for live streaming—and coordinate
+                    with the team to maintain operational efficiency across both
+                    design development and event support.
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-left">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-line"></div>
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-period">2026 — Sekarang</div>
+                  <div class="timeline-title">
+                    Teaching Assistant — Data Structures and Algorithms
+                  </div>
+                  <div class="timeline-place">
+                    Universitas Sebelas Maret · Surakarta
+                  </div>
+                  <div class="timeline-desc">
+                    As a Teaching Assistant for Data Structures and Algorithms,
+                    I am responsible for guiding students through the
+                    complexities of algorithms and the implementation of data
+                    structures. This role has sharpened my technical
+                    communication skills, allowing me to translate abstract
+                    concepts into accessible explanations while mentoring
+                    students in writing efficient, well-structured, and
+                    maintainable code.
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-left">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-line"></div>
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-period">2026 — Sekarang</div>
+                  <div class="timeline-title">
+                    Teaching Assistant — Discrete Mathematics
+                  </div>
+                  <div class="timeline-place">
+                    Universitas Sebelas Maret · Surakarta
+                  </div>
+                  <div class="timeline-desc">
+                    As a Teaching Assistant for Discrete Mathematics, I focus on
+                    bridging the gap between abstract mathematical concepts and
+                    computational solutions. I mentor students in translating
+                    complex mathematical equations into efficient algorithms and
+                    guiding them through the practical implementation of these
+                    equations to derive reliable computational results.
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-left">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-line"></div>
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-period">2025</div>
+                  <div class="timeline-title">Staff — Advokesma</div>
+                  <div class="timeline-place">
+                    Universitas Sebelas Maret · Surakarta
+                  </div>
+                  <div class="timeline-desc">
+                    As a staff member of the Advocacy and Student Welfare
+                    division (Advokesma), I am responsible for disseminating
+                    information regarding scholarships, internships, and
+                    academic competitions. Beyond that, I actively advocate for
+                    mental health awareness among students. I also provide
+                    cross-divisional support, frequently collaborating with
+                    other teams to ensure the successful execution of projects,
+                    notably
+                    <a
+                      href="https://www.instagram.com/pingfest/"
+                      style="color: var(--navy)"
+                      >PINGFEST 2025</a
+                    >.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pendidikan -->
+          <div class="cv-card reveal reveal-delay-2">
+            <div class="cv-card-title">Riwayat Pendidikan</div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-left">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-line"></div>
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-period">2024 — Sekarang</div>
+                  <div class="timeline-title">S1 Informatika</div>
+                  <div class="timeline-place">
+                    Universitas Sebelas Maret · Surakarta
+                  </div>
+                  <div class="timeline-desc">
+                    Passionate about web development, AI integration, and
+                    sharing knowledge to empower others. IPK: 3.91 / 4.00
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-left">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-line"></div>
+                </div>
+                <div class="timeline-body">
+                  <div class="timeline-period">2021 — 2024</div>
+                  <div class="timeline-title">SMA Negeri 1 Surakarta</div>
+                  <div class="timeline-place">Jurusan MIPA · Surakarta</div>
+                  <div class="timeline-desc">
+                    <li>
+                      Performing Arts: Active member of the theater community
+                      and passionate about dance.
+                    </li>
+                    <li>Academic Interests: Mathematics and Informatics.</li>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hard Skills -->
+          <div class="cv-card reveal">
+            <div class="cv-card-title">Hard Skills</div>
+            <div class="hardskill-grid" id="hardskillGrid">
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">HTML</span
+                  ><span class="hardskill-pct">100%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="100"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">CSS</span
+                  ><span class="hardskill-pct">80%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="80"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">JavaScript</span
+                  ><span class="hardskill-pct">75%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="75"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">JQuery</span
+                  ><span class="hardskill-pct">60%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="60"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">PHP</span
+                  ><span class="hardskill-pct">50%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="50"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">Laravel</span
+                  ><span class="hardskill-pct">40%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="40"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">SQL</span
+                  ><span class="hardskill-pct">60%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="60"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">Java</span
+                  ><span class="hardskill-pct">70%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="70"></div>
+                </div>
+              </div>
+              <div class="hardskill-item">
+                <div class="hardskill-top">
+                  <span class="hardskill-name">Git</span
+                  ><span class="hardskill-pct">85%</span>
+                </div>
+                <div class="hardskill-bar">
+                  <div class="hardskill-fill" data-pct="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-logo">H<span>ana</span> ✦</div>
+      <p class="footer-text">© 2026 Hanadul. All Rights Reserved.</p>
+      <a href="index.html" class="footer-back">← Back to Home</a>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Animate skill bars on scroll
+      const fills = document.querySelectorAll(".hardskill-fill");
+      const barObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.style.width = e.target.dataset.pct + "%";
+              barObserver.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.3 },
+      );
+      fills.forEach((f) => barObserver.observe(f));
+    </script>
+  </body>
+</html>
